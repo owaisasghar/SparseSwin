@@ -1,0 +1,10 @@
+tensorboardX
+pycocotools
+wandb
+matplotlib
+opencv-python
+pillow
+tqdm
+numpy
+torch
+torchvision
